@@ -98,6 +98,7 @@
     display: inline-block;
     cursor: pointer;
     transition: transform 0.3s ease, text-shadow 0.3s ease, color 0.3s ease;
+    cursor: default;
 }
 
 #modernMainText::after,
@@ -114,6 +115,7 @@
     transform: scaleX(0);
     transform-origin: bottom right;
     transition: transform 0.3s ease-out;
+    cursor: default;
 }
 
 #modernMainText::after,
@@ -128,6 +130,7 @@
     transform: scaleX(0);
     transform-origin: bottom right;
     transition: transform 0.3s ease-out;
+    cursor: default;
 }
 
 #modernMainText:hover,
@@ -135,6 +138,7 @@
 .livingHistortText:hover,
 #livinghistoryMainText:hover {
     transform: translateY(-4px);
+    cursor: default;
 }
 
 #modernMainText:hover::after,
@@ -143,6 +147,7 @@
 #livinghistoryMainText:hover::after {
     transform: scaleX(1);
     transform-origin: bottom left;
+    cursor: default;
 }
 
 .livingHistortText {
@@ -152,6 +157,7 @@
 
 .livingHistortText:hover {
     color: gold;
+    cursor: default;
 }
 
 .mainTextRow1Right {
