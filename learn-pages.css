@@ -1,0 +1,214 @@
+* {
+    margin: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html { 
+    scroll-behavior: smooth; 
+}
+
+.mainContainer {
+    background-color: white;
+    margin: 25px 15px;
+    padding: 40px;
+    border-radius: 10px;
+    display: flex;
+    gap: 40px;
+}
+
+.fullContainer {
+    background-color: white;
+    margin: 25px 15px;
+    padding: 45px 40px;
+    border-radius: 10px;
+}
+
+.headerWrapper {
+    max-width: 1200px;
+    margin: 0 auto 30px auto;
+}
+
+.collumnLeft {
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+}
+
+.row1 {
+    width: 100%;
+    margin-bottom: 25px;
+}
+
+.row2 {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.sectionTitle {
+    font-family: 'Lemon Milk', sans-serif;
+    font-size: 28px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.lineSeperation {
+    background-color: black;
+    height: 2px;
+    width: 100%;
+}
+
+.infoBlock {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.subHeading {
+    font-family: 'Lemon Milk', sans-serif;
+    font-size: 19px;
+    letter-spacing: 1px;
+    color: black;
+}
+
+.timelineItem {
+    padding-left: 16px;
+    border-left: 3px solid black;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.yearTag {
+    font-family: 'Lemon Milk', sans-serif;
+    font-size: 14px;
+    color: #555;
+    letter-spacing: 1px;
+}
+
+.timelineItem h3 {
+    font-size: 17px;
+    color: black;
+}
+
+.timelineItem p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #333;
+}
+
+.bodyText {
+    font-size: 15px;
+    line-height: 1.65;
+    color: #222;
+}
+
+.collumnRight {
+    width: 35%;
+    height: 800px;
+}
+
+.sideImage {
+    object-fit: cover;
+    height: 95%;
+    width: 100%;
+    border-radius: 10px;
+}
+
+.featureList {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+.featureRow {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    padding-bottom: 35px;
+    border-bottom: 1px solid #e0e0e0;
+    scroll-margin-top: 30px;
+}
+
+.featureRow:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.featureRow.reverse {
+    flex-direction: row-reverse;
+}
+
+.featureImage {
+    width: 45%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.featureText {
+    width: 55%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.featureTag {
+    font-size: 13px;
+    font-weight: bold;
+    color: gray;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.featureTitle {
+    font-family: 'Lemon Milk', sans-serif;
+    font-size: 21px;
+    color: black;
+}
+
+.featureDesc {
+    font-size: 15px;
+    line-height: 1.65;
+    color: #333;
+}
+
+@media (max-width: 768px) {
+    .mainContainer,
+    .fullContainer {
+        margin: 15px 10px;
+        padding: 25px 20px;
+        flex-direction: column;
+    }
+
+    .collumnLeft,
+    .collumnRight {
+        width: 100%;
+    }
+
+    .collumnRight {
+        height: 350px;
+    }
+
+    .sectionTitle {
+        font-size: 22px;
+    }
+
+    .featureRow,
+    .featureRow.reverse {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .featureImage,
+    .featureText {
+        width: 100%;
+    }
+
+    .featureImage {
+        height: 220px;
+    }
+}

@@ -1,0 +1,175 @@
+* {
+    margin: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.mainContainer {
+    background-color: white;
+    margin: 25px 15px;
+    padding: 40px;
+    border-radius: 10px;
+    display: flex;
+    gap: 40px;
+}
+
+.collumnLeft {
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+}
+
+.row1 {
+    width: 100%;
+    margin-bottom: 25px;
+}
+
+.row2 {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.sectionTitle {
+    font-family: 'Lemon Milk', sans-serif;
+    font-size: 28px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.lineSeperation {
+    background-color: black;
+    height: 2px;
+    width: 100%;
+}
+
+.infoBlock {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.subHeading {
+    font-family: 'Lemon Milk', sans-serif;
+    font-size: 19px;
+    letter-spacing: 1px;
+    color: black;
+}
+
+.infoBox {
+    background-color: whitesmoke;
+    border: 1px solid #e5e5e5;
+    border-radius: 12px;
+    padding: 15px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.infoRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #e0e0e0;
+    font-size: 15px;
+    gap: 20px;
+}
+
+.infoRow:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.labelBold {
+    font-weight: bold;
+    color: black;
+    min-width: 150px;
+}
+
+.valueText {
+    color: #333;
+    text-align: right;
+}
+
+.detailItem {
+    padding-left: 14px;
+    border-left: 3px solid black;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.detailItem h3 {
+    font-size: 16px;
+    color: black;
+}
+
+.detailItem p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #333;
+}
+
+.policyList {
+    padding-left: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 15px;
+    line-height: 1.6;
+    color: #222;
+}
+
+.infoNote {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #555;
+    background-color: #fafafa;
+    border-left: 3px solid black;
+    padding: 10px 14px;
+    border-radius: 4px;
+}
+
+.collumnRight {
+    width: 35%;
+    height: 800px;
+}
+
+.sideImage {
+    object-fit: cover;
+    height: 95%;
+    width: 100%;
+    border-radius: 10px;
+}
+
+@media (max-width: 768px) {
+    .mainContainer {
+        margin: 15px 10px;
+        padding: 25px 20px;
+        flex-direction: column;
+    }
+
+    .collumnLeft {
+        width: 100%;
+    }
+
+    .sectionTitle {
+        font-size: 22px;
+    }
+
+    .infoRow {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 4px;
+    }
+
+    .valueText {
+        text-align: left;
+    }
+
+    .collumnRight {
+        width: 100%;
+        height: 350px;
+    }
+}
